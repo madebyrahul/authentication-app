@@ -41,7 +41,7 @@ const Login = () => {
     console.log(formData)
     try {
       setIsLoading(true)
-      const res = await axios.post(`http://localhost:8000/user/login`, formData, {
+      const res = await axios.post(`https://authentication-app-pavx.onrender.com/user/login`, formData, {
         headers: {
           "Content-Type": "application/json",
         },
